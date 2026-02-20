@@ -16,6 +16,10 @@ This project demonstrates applied data engineering, geospatial visualization, an
 
 ---
 
+## Video Demo
+
+https://github.com/user-attachments/assets/d1693920-6d2c-4e16-b9fd-4708c9c1185c
+
 ## Key Features
 
 ### 1. KPI Metrics (Operational Indicators)
